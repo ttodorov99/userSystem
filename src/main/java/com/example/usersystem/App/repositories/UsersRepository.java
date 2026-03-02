@@ -1,0 +1,11 @@
+package com.example.usersystem.App.repositories;
+
+import com.example.usersystem.App.entities.Users;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface UsersRepository extends JpaRepository<Users, Integer> {
+
+    Users findByUserNamesId(Integer userNames_id);
+}
